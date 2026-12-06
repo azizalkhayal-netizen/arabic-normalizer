@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "arabic-normalizer"
+version = "0.1.0"
+description = "Lightweight Arabic text normalization for search and NLP"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [{ name = "Abdulaziz Alkhayyal" }]
+keywords = ["arabic", "nlp", "text", "normalization"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Natural Language :: Arabic",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/azizalkhayal-netizen/arabic-normalizer"
